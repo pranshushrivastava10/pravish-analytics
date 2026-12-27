@@ -1,7 +1,7 @@
 # Pravish Analytics
 
 Founder-led studio for Data/BI, software & automation, QA/testing and growth
-marketing — operated by four AI agent teams, led by Senior Data Analyst
+marketing — with four specialist teams — Data, Development, Testing, Marketing — led by Senior Data Analyst
 Pranshu Shrivastava (Kochi, India).
 
 Live site: https://pranshushrivastava10.github.io/pravish-analytics/

@@ -1,8 +1,8 @@
 # Pravish Analytics
 
-Founder-led studio for Data/BI, software & automation, QA/testing and growth
-marketing — with four specialist teams — Data, Development, Testing, Marketing — led by Senior Data Analyst
-Pranshu Shrivastava (Kochi, India).
+Founder-led Power BI studio for dashboard creation, dashboard maintenance
+and semantic models — led by Senior Data Analyst Pranshu Shrivastava
+(Kochi, India), serving any industry.
 
 Live site: https://pranshushrivastava10.github.io/pravish-analytics/
 Portfolio: https://pranshushrivastava10.github.io/Pranshu-Shrivastava/
